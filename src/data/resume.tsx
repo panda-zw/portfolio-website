@@ -170,7 +170,127 @@ export const DATA = {
       end: "2017",
     },
   ],
+  certifications: [
+    {
+      name: "GitHub Foundations",
+      issuer: "GitHub",
+      href: "https://resources.github.com/learn/certifications/",
+      logoUrl: "/github-logo.svg",
+      date: "October 2024",
+    },
+  ],
   projects: [
+    {
+      title: "263Claims",
+      href: "https://263claims.co.zw",
+      dates: "November 2026 - Present",
+      active: true,
+      description:
+        "A motor claims platform for Zimbabwean insurers. Claims are lodged on WhatsApp, checked with AI, and repairers are paid from one place, with every step on record.",
+      technologies: [
+        "Next.js",
+        "Typescript",
+        "NestJS",
+        "MySQL",
+        "Redis",
+        "Claude AI",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://263claims.co.zw",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/263claims.jpg",
+      video: "",
+    },
+    {
+      title: "Herdman",
+      href: "https://herdman.co.zw",
+      dates: "September 2026 - Present",
+      active: true,
+      description:
+        "Livestock records for Southern African farms. Capture data at the crush pen with no signal, keep a tamper-proof history, and report from the office.",
+      technologies: [
+        "Next.js",
+        "Typescript",
+        "NestJS",
+        "Postgres",
+        "Redis",
+        "React Native",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://herdman.co.zw",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/herdman.jpg",
+      video: "",
+    },
+    {
+      title: "OonoBox",
+      href: "https://oonobox.co.zw",
+      dates: "May 2026 - Present",
+      active: true,
+      description:
+        "A shared inbox for growing teams. WhatsApp, Instagram, Messenger, email and website live chat, all in one place.",
+      technologies: [
+        "Next.js",
+        "Typescript",
+        "NestJS",
+        "Postgres",
+        "Redis",
+        "Websockets",
+        "React Native",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://oonobox.co.zw",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Docs",
+          href: "https://docs.oonobox.co.zw",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "iOS",
+          href: "https://apps.apple.com/zw/app/oonobox/id6773485947",
+          icon: <Icons.apple className="size-3" />,
+        },
+      ],
+      image: "/projects/oonobox.jpg",
+      video: "",
+    },
+    {
+      title: "Koonda",
+      href: "https://koonda.co.zw",
+      dates: "November 2025 - Present",
+      active: true,
+      description:
+        "A tender response platform for bid teams. Discover public-sector and corporate tenders, draft responses with AI, and manage compliance and submissions in one place.",
+      technologies: [
+        "Next.js",
+        "Typescript",
+        "NestJS",
+        "Postgres",
+        "Redis",
+        "OpenAI",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://koonda.co.zw",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/koonda.jpg",
+      video: "",
+    },
     {
       title: "Yosub App",
       href: "https://yosub.app",
@@ -206,7 +326,7 @@ export const DATA = {
     },
     {
       title: "Soko Market",
-      href: "https://sokomarket.app",
+      href: "https://soko.co.zw",
       dates: "September 2025 - Present",
       active: true,
       description: 
@@ -219,11 +339,6 @@ export const DATA = {
         "React Native",
       ],
       links: [
-        {
-          type: "Website",
-          href: "https://sokomarket.app",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Website",
           href: "https://soko.co.zw",
@@ -243,64 +358,64 @@ export const DATA = {
       image: "",
       video: "https://oono.eu-central-1.linodeobjects.com/portfolio%2Fsoko-video.mp4",
     },
-    {
-      title: "FixMyCV",
-      href: "https://fixmycv.app",
-      dates: "January 2025",
-      active: true,
-      description:
-        "Ai-Powered CV and Cover letter tailoring platform that helps job seekers create a professional CV and Cover letter in minutes. The platform uses AI to analyze job descriptions and tailor CVs to match the job requirements.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "Postgres",
-        "Websockets",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "FastAPI",
-        "Python",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://fixmycv.app",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video:
-        "https://oono.eu-central-1.linodeobjects.com/fixmycv.app/FixMyCV - AI-Powered CV and Cover Letter Tailoring.mp4",
-    },
-    {
-      title: "Oono Events",
-      href: "https://oono.co.zw",
-      dates: "January 2024 - June 2024",
-      active: true,
-      description:
-        "Developed an event management solution to streamline event organization with features like offline ticketing, addressing payment gateway limitations in regions with infrastructure challenges.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "MongoDB",
-        "FastAPI",
-        "Python",
-        "Redis",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://oono.co.zw",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video:
-        "https://oono.eu-central-1.linodeobjects.com/portfolio/oono-events-video.mp4",
-    },
+    // {
+    //   title: "FixMyCV",
+    //   href: "https://fixmycv.app",
+    //   dates: "January 2025",
+    //   active: true,
+    //   description:
+    //     "Ai-Powered CV and Cover letter tailoring platform that helps job seekers create a professional CV and Cover letter in minutes. The platform uses AI to analyze job descriptions and tailor CVs to match the job requirements.",
+    //   technologies: [
+    //     "Next.js",
+    //     "Typescript",
+    //     "Postgres",
+    //     "Websockets",
+    //     "TailwindCSS",
+    //     "Stripe",
+    //     "Shadcn UI",
+    //     "FastAPI",
+    //     "Python",
+    //   ],
+    //   links: [
+    //     {
+    //       type: "Website",
+    //       href: "https://fixmycv.app",
+    //       icon: <Icons.globe className="size-3" />,
+    //     },
+    //   ],
+    //   image: "",
+    //   video:
+    //     "https://oono.eu-central-1.linodeobjects.com/fixmycv.app/FixMyCV - AI-Powered CV and Cover Letter Tailoring.mp4",
+    // },
+    // {
+    //   title: "Oono Events",
+    //   href: "https://oono.co.zw",
+    //   dates: "January 2024 - June 2024",
+    //   active: true,
+    //   description:
+    //     "Developed an event management solution to streamline event organization with features like offline ticketing, addressing payment gateway limitations in regions with infrastructure challenges.",
+    //   technologies: [
+    //     "Next.js",
+    //     "Typescript",
+    //     "MongoDB",
+    //     "FastAPI",
+    //     "Python",
+    //     "Redis",
+    //     "TailwindCSS",
+    //     "Stripe",
+    //     "Shadcn UI",
+    //   ],
+    //   links: [
+    //     {
+    //       type: "Website",
+    //       href: "https://oono.co.zw",
+    //       icon: <Icons.globe className="size-3" />,
+    //     },
+    //   ],
+    //   image: "",
+    //   video:
+    //     "https://oono.eu-central-1.linodeobjects.com/portfolio/oono-events-video.mp4",
+    // },
     // {
     //   title: "Oono Cloud",
     //   href: "https://app.oono.cloud",
@@ -367,6 +482,86 @@ export const DATA = {
   ],
   other_projects: [
     {
+      title: "263Claims",
+      dates: "November 2026",
+      location: "",
+      description:
+        "A motor claims platform for Zimbabwean insurers. Claims are lodged on WhatsApp, checked with AI, and repairers are paid from one place, with every step on record.",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://263claims.co.zw",
+        },
+      ],
+    },
+    {
+      title: "Herdman",
+      dates: "September 2026",
+      location: "",
+      description:
+        "Livestock records for Southern African farms. Capture data at the crush pen with no signal, keep a tamper-proof history, and report from the office.",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://herdman.co.zw",
+        },
+      ],
+    },
+    {
+      title: "FireAlert",
+      dates: "July 2026",
+      location: "",
+      description:
+        "An early warning system for fires near plantation sites. It ingests satellite fire detections, matches them against registered sites, and alerts the right people.",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://firealert.co.zw",
+        },
+      ],
+    },
+    {
+      title: "OonoBox",
+      dates: "May 2026",
+      location: "",
+      description:
+        "A shared inbox for growing teams. WhatsApp, Instagram, Messenger, email and website live chat, all in one place.",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://oonobox.co.zw",
+        },
+        {
+          title: "Docs",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://docs.oonobox.co.zw",
+        },
+        {
+          title: "iOS",
+          icon: <Icons.apple className="h-4 w-4" />,
+          href: "https://apps.apple.com/zw/app/oonobox/id6773485947",
+        },
+      ],
+    },
+    {
+      title: "Koonda",
+      dates: "November 2025",
+      location: "",
+      description:
+        "A tender response platform for bid teams. Discover public-sector and corporate tenders, draft responses with AI, and manage compliance and submissions in one place.",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://koonda.co.zw",
+        },
+      ],
+    },
+    {
       title: "Yosub App",
       dates: "November 2025",
       location: "",
@@ -397,11 +592,6 @@ export const DATA = {
       description:
         "Zimbabwe's premier online marketplace where communities come together to buy, sell, and discover unique items through auctions and free listings",
       links: [
-        {
-          title: "Website",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://sokomarket.app",
-        },
         {
           title: "Website",
           icon: <Icons.globe className="h-4 w-4" />,

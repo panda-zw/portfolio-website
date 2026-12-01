@@ -100,6 +100,25 @@ export default function Page() {
           ))}
         </div>
       </section>
+      <section id="certifications">
+        <div className="flex min-h-0 flex-col gap-y-3">
+          <BlurFade delay={BLUR_FADE_DELAY * 8.5}>
+            <h2 className="text-xl font-bold">Certifications</h2>
+          </BlurFade>
+          {DATA.certifications.map((cert, id) => (
+            <BlurFade key={cert.name} delay={BLUR_FADE_DELAY * 9 + id * 0.05}>
+              <ResumeCard
+                href={cert.href}
+                logoUrl={cert.logoUrl}
+                altText={cert.issuer}
+                title={cert.name}
+                subtitle={cert.issuer}
+                period={cert.date}
+              />
+            </BlurFade>
+          ))}
+        </div>
+      </section>
       <section id="skills">
         <div className="flex min-h-0 flex-col gap-y-3">
           <BlurFade delay={BLUR_FADE_DELAY * 9}>
