@@ -11,9 +11,9 @@ export const DATA = {
   initials: "PM",
   url: "https://panashemapika.co.zw",
   description:
-    "I'm a software engineer with a passion for building products that solve real-world problems and I like to have fun while doing it.",
+    "I'm a software developer with a passion for building products that solve real-world problems and I like to have fun while doing it.",
   summary:
-    "Innovative Software Engineer with 7 years of experience, adept at thriving in dynamic and challenging environments to deliver cutting-edge software solutions. Skilled in designing, building, and developing software across various industries, with a strong focus on efficiency and precision. A collaborative team player dedicated to driving projects to successful completion, ensuring both speed and accuracy in achieving objectives.",
+    "Innovative Software Developer with 7 years of experience, adept at thriving in dynamic and challenging environments to deliver cutting-edge software solutions. Skilled in designing, building, and developing software across various industries, with a strong focus on efficiency and precision. A collaborative team player dedicated to driving projects to successful completion, ensuring both speed and accuracy in achieving objectives.",
   avatarUrl: "/me.webp",
   skills: [
     "React",
@@ -372,7 +372,6 @@ export const DATA = {
       location: "",
       description:
         "A subscription management mobile app that simplifies tracking and managing all your subscriptions in one place, helping you stay organized and avoid unexpected charges.",
-      image: "/project-logo.svg",
       links: [
         {
           title: "Website",
@@ -397,7 +396,6 @@ export const DATA = {
       location: "",
       description:
         "Zimbabwe's premier online marketplace where communities come together to buy, sell, and discover unique items through auctions and free listings",
-      image: "/project-logo.svg",
       links: [
         {
           title: "Website",
@@ -427,7 +425,6 @@ export const DATA = {
       location: "",
       description:
         "Ai-Powered CV and Cover letter tailoring platform that helps job seekers create a professional CV and Cover letter in minutes. The platform uses AI to analyze job descriptions and tailor CVs to match the job requirements.",
-      image: "/project-logo.svg",
       links: [
         {
           title: "Website",
@@ -442,7 +439,6 @@ export const DATA = {
       location: "",
       description:
         "Developed an event management solution to streamline event organization with features like offline ticketing, addressing payment gateway limitations in regions with infrastructure challenges.",
-      image: "/project-logo.svg",
       links: [
         {
           title: "Website",
@@ -457,7 +453,6 @@ export const DATA = {
       location: "",
       description:
         "A platform designed for easy file organization and access, featuring real-time updates and secure access from anywhere. Simplifies digital workflows for users across various environments.",
-      image: "/project-logo.svg",
       links: [
         {
           title: "Website",
@@ -472,7 +467,6 @@ export const DATA = {
       location: "",
       description:
         "A secure chat application with end-to-end encryption, real-time updates, and support for audio and video calls, enabling efficient and protected communication",
-      image: "/project-logo.svg",
       links: [
         {
           title: "Website",
@@ -487,7 +481,6 @@ export const DATA = {
       location: "",
       description:
         "Developed a URL shortener that allows users to create custom short links for easy sharing and tracking of links. This was mostly for personal use and for my own projects. This only took a few hours to build and deploy.",
-      image: "/project-logo.svg",
       links: [
         {
           title: "Website",
@@ -502,7 +495,6 @@ export const DATA = {
       location: "",
       description:
         "A platform that empowers communities to monitor and protect children using facial recognition and rapid response to risks involving missing or vulnerable kids, ensuring their safety through collaborative efforts",
-      image: "/project-logo.svg",
       links: [
         {
           title: "Website",

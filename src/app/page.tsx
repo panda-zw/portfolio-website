@@ -1,4 +1,3 @@
-import { HackathonCard } from "@/components/hackathon-card";
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { ProjectCard } from "@/components/project-card";
@@ -127,9 +126,8 @@ export default function Page() {
                   Check out my latest work
                 </h2>
                 <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                  From the basics to the borderline insane, I&apos;ve worked on
-                  it all. Here are a few projects that keep me up at night (in a
-                  good way).
+                  A few things I&apos;ve built recently, from mobile apps to
+                  full-stack platforms solving real-world problems.
                 </p>
               </div>
             </div>
@@ -157,14 +155,14 @@ export default function Page() {
 
           {/* More  projects button */}
           <BlurFade delay={BLUR_FADE_DELAY * 16}>
-            <li className="mt-6 flex justify-center align-center w-full">
+            <div className="mt-6 flex w-full justify-center">
               <Link
                 href="/projects"
                 className="rounded-md bg-primary/10 px-4 py-2 text-sm font-medium text-primary transition-colors hover:bg-primary/20"
               >
                 View All Highlight Projects
               </Link>
-            </li>
+            </div>
           </BlurFade>
         </div>
       </section>
@@ -179,15 +177,21 @@ export default function Page() {
                 Get in Touch
               </h2>
               <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                Want to chat? Just shoot me a dm{" "}
+                Want to chat? Send me an{" "}
                 <Link
-                  href={DATA.contact.social.X.url}
+                  href={DATA.contact.social.email.url}
                   className="text-blue-500 hover:underline"
                 >
-                  with a direct question on twitter
+                  email
                 </Link>{" "}
-                and I&apos;ll respond whenever I can. I will ignore all
-                soliciting.
+                or a message on{" "}
+                <Link
+                  href={DATA.contact.social.LinkedIn.url}
+                  className="text-blue-500 hover:underline"
+                >
+                  LinkedIn
+                </Link>{" "}
+                and I&apos;ll get back to you as soon as I can.
               </p>
             </div>
           </BlurFade>
